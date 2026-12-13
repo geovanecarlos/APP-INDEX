@@ -123,7 +123,6 @@ with tab1:
             unsafe_allow_html=True
         )
 
-
         st.markdown(horizontal_bar, True)
 
         st.markdown("""
