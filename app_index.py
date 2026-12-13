@@ -107,10 +107,8 @@ with tab1:
             <p><em>Drumond, A.; Nogueira, N. C. O; Reboita, M. S.; Miguel, G. C. (2025). Teleconnection Indices: an updated version for the current climate.</em></p>
             
             Access: https://www.clivar.org/documents/exchanges-84
-
             <br><br>
             <b>How to know if a mode is in its active phase?</b><br>
-
             The identification of an active phase depends on the specific definition adopted for each teleconnection index 
             and should not be based universally on a single threshold. For indices without an established operational criterion, 
             we suggest downloading the index time series, computing the monthly standard deviation for the month of interest, 
