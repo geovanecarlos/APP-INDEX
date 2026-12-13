@@ -90,6 +90,7 @@ with tab1:
 
         st.markdown(title_html, unsafe_allow_html=True)
         horizontal_bar = "<hr style='margin-top: 0; margin-bottom: 0; height: 1px; border: 1px solid #ff9793;'><br>"
+
         st.markdown(
             """
             <div style='text-align: justify'>
@@ -104,17 +105,24 @@ with tab1:
             For each index, you will find an interactive button that provides the plotted time series, the data in ASCII format, and a description of the
             methodology used in the calculation of the index. If you use this tool, please cite the following article:
             <p><em>Drumond, A.; Nogueira, N. C. O; Reboita, M. S.; Miguel, G. C. (2025). Teleconnection Indices: an updated version for the current climate.</em></p>
-           
-           Access: https://www.clivar.org/documents/exchanges-84
             
+            Access: https://www.clivar.org/documents/exchanges-84
+
+            <br><br>
             <b>How to know if a mode is in its active phase?</b><br>
-        
-            We suggest that the user download the index time series, compute the monthly standard deviation for the month of interest,
-            and then check whether the index shown on the website is above or below ±1 standard deviation. If this condition is met,
-            the mode is considered to be in its active phase.
+
+            The identification of an active phase depends on the specific definition adopted for each teleconnection index 
+            and should not be based universally on a single threshold. For indices without an established operational criterion, 
+            we suggest downloading the index time series, computing the monthly standard deviation for the month of interest, 
+            and checking whether the value shown on the website exceeds 1 standard deviation as a general diagnostic indicator 
+            of an active phase. However, users should consult the references provided for each index to check whether it follows 
+            specific thresholds and persistence criteria defined in the literature.
+
             </div>
-            """, unsafe_allow_html=True
+            """,
+            unsafe_allow_html=True
         )
+
 
         st.markdown(horizontal_bar, True)
 
